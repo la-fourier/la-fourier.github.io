@@ -3,191 +3,35 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
 <title>Johannes Loos</title>
-<meta name="description" content="Johannes Loos studiert Mathematik an der Universität Bonn. Zahlentheorie, Wettbewerbsmathematik, Rust und Python, Talentförderung beim QED e. V.">
-<meta name="color-scheme" content="light dark">
-<link rel="alternate" hreflang="en" href="en.html">
-<link rel="preload" href="fonts/serif-400.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="style.css">
+<style>
+@font-face{font-family:"Libertinus";src:url(fonts/serif-400.woff) format("woff");font-display:swap}
+@font-face{font-family:"Libertinus";src:url(fonts/serif-400i.woff) format("woff");font-style:italic;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d0e18);--ink:light-dark(#14110f,#e9e9f1);--soft:light-dark(#5d606b,#a3a6b8);--blue:light-dark(#1d2bd8,#8e9bff);--dot:light-dark(#d9dbe6,#2a2c3d)}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Libertinus",Georgia,serif;display:grid;place-items:center;padding:24px}
+main{display:grid;gap:22px;justify-items:center;text-align:center}
+svg{width:132px;height:132px}
+h1{font-weight:400;font-size:clamp(34px,7vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0}
+p{margin:0;color:var(--soft);font-style:italic}
+</style>
 </head>
 <body>
-
-<header class="bar">
-  <div class="wrap">
-    <a class="me" href="#top">Johannes Loos</a>
-    <nav aria-label="Seitennavigation">
-      <a href="#ueber">Über mich</a>
-      <a href="#werdegang">Werdegang</a>
-      <a href="#auszeichnungen">Auszeichnungen</a>
-      <a href="#engagement">Engagement</a>
-      <a href="#projekte">Projekte</a>
-      <a href="#kontakt">Kontakt</a>
-      <a class="lang" href="en.html" hreflang="en" lang="en">English</a>
-    </nav>
-  </div>
-</header>
-
-<main id="top">
-<div class="wrap">
-
-  <div class="title">
-    <div>
-      <h1>Johannes Loos</h1>
-      <p class="role">Studiert Mathematik mit Nebenfach Informatik an der Universität Bonn. Stipendiat des Cusanuswerks.</p>
-    </div>
-    <img class="portrait" src="foto.jpg" alt="Porträt von Johannes Loos" width="148" height="178">
-  </div>
-
-  <div class="fig" role="img" aria-label="Gaußsche Primzahlen in der komplexen Ebene, als Punktmuster gezeichnet"><svg aria-hidden="true"></svg></div>
-  <p class="cap">
-    <span><b>Gaußsche Primzahlen</b> a + bi im Ausschnitt <span id="gp-range">|a| ≤ 52</span>: <span id="gp-count">…</span> Stück, symmetrisch unter Drehung um 90°.</span>
-    <span class="key"><i></i> prim in ℤ[i]</span>
-  </p>
-
-  <section id="ueber">
-    <h2>Über mich</h2>
-    <div class="two">
-      <div>
-        <p>Seit dem Wintersemester 2026/27 studiere ich Mathematik in Bonn. Davor habe ich parallel zur Schule fünf Semester Frühstudium an der Universität Würzburg absolviert, von Linearer Algebra bis zur Algebra, deren mündliche Modulprüfung ich mit 1,0 abgeschlossen habe.</p>
-        <p>Mathematisch zieht mich die Zahlentheorie an: diophantische Gleichungen, Reziprozitätsgesetze, L-Funktionen. Mich fasziniert, wie sich ihre Grundbegriffe über die Jahrhunderte verwandelt haben. Geprägt hat mich die Wettbewerbsmathematik, die ich heute beim QED e.&nbsp;V. als Kassenwart, Organisator und Referent weitergebe.</p>
-        <p>Ich programmiere in Rust und Python, am liebsten Open Source. Technik verantwortungsvoll zu gestalten, braucht für mich beides: Sachverstand und einen ethischen Kompass.</p>
-      </div>
-      <aside class="note">
-        <dl>
-          <div><dt>Studium</dt><dd>B.Sc. Mathematik, Nebenfach Informatik, Universität Bonn</dd></div>
-          <div><dt>Stipendien</dt><dd>Cusanuswerk · e-fellows.net</dd></div>
-          <div><dt>Abitur</dt><dd>1,0, Wirsberg-Gymnasium Würzburg (2026)</dd></div>
-          <div><dt>Schwerpunkte</dt><dd>Algebra und Zahlentheorie</dd></div>
-        </dl>
-      </aside>
-    </div>
-    <div class="figs">
-      <div><b>&gt; 2000 h</b><span>mit Wettbewerbsaufgaben verbracht</span></div>
-      <div><b>&gt; 250</b><span>Seiten eigene Beweise</span></div>
-      <div><b>4×</b><span>in der Vorauswahl zum deutschen IMO-Team</span></div>
-      <div><b>60.000 €</b><span>Jahresumsatz, den ich beim QED verantworte</span></div>
-    </div>
-  </section>
-
-  <section id="werdegang">
-    <h2>Werdegang</h2>
-    <div class="tl" data-from="2017" data-to="2027.5" data-now="2026.92">
-      <div class="row"><div class="lab">Universität Bonn<small>B.Sc. Mathematik</small></div><div class="track"><span class="seg" data-a="2026.8"></span></div></div>
-      <div class="row"><div class="lab">Frühstudium, Uni Würzburg<small>5 Semester</small></div><div class="track"><span class="seg" data-a="2022.3" data-b="2022.75"></span><span class="seg" data-a="2024.8" data-b="2026.6"></span></div></div>
-      <div class="row"><div class="lab">Wirsberg-Gymnasium<small>Abitur 1,0</small></div><div class="track"><span class="seg lite" data-a="2017.7" data-b="2026.5"></span><span class="pt" data-at="2026.5" title="Abitur"></span></div></div>
-      <div class="row"><div class="lab">Mathematikwettbewerbe<small>Punkte: Landessiege, BWM 1. Preis, Riegel-Preis</small></div><div class="track"><span class="seg lite" data-a="2018.8" data-b="2026.3"></span><span class="pt" data-at="2021.5" title="Landessieger LWMB 2021"></span><span class="pt" data-at="2023.5" title="Landessieger LWMB 2023"></span><span class="pt" data-at="2023.85" title="BWM 1. Preis, Kolloquium"></span><span class="pt" data-at="2026.5" title="Hans-Riegel-Fachpreis"></span></div></div>
-      <div class="row"><div class="lab">QED e.&nbsp;V.<small>Teilnehmer, dann Organisator und Kasse</small></div><div class="track"><span class="seg lite" data-a="2021.6" data-b="2023.8"></span><span class="seg" data-a="2023.8"></span></div></div>
-      <div class="row"><div class="lab">Zeltlager Maihingen<small>Betreuer 2024 und 2025</small></div><div class="track"><span class="pt" data-at="2024.6" title="Zeltlager 2024"></span><span class="pt" data-at="2025.6" title="Zeltlager 2025"></span></div></div>
-    </div>
-    <div class="axis"><div></div><div class="ticks"></div></div>
-    <p class="cap"><span>Hell: Schule und Teilnahme. Dunkel: Studium und Ämter. Gestrichelt: heute.</span></p>
-  </section>
-
-  <section id="auszeichnungen">
-    <h2>Auszeichnungen</h2>
-    <div class="scroll">
-    <table>
-      <thead><tr><th>Jahr</th><th>Auszeichnung</th><th>Anlass</th></tr></thead>
-      <tbody>
-        <tr><td class="y">2026</td><td><b>Dr. Hans Riegel-Fachpreis Mathematik, 1. Platz</b></td><td class="d">W-Seminararbeit „Zum Bundeswettbewerb Mathematik 2025“, FAU Erlangen-Nürnberg</td></tr>
-        <tr><td class="y">2026</td><td><b>DMV-Abiturpreis Mathematik</b></td><td class="d">Deutsche Mathematiker-Vereinigung</td></tr>
-        <tr><td class="y">2026</td><td><b>Náboj, 1. Platz</b></td><td class="d">Team-Wettbewerb, Kategorie Senioren, Standort Würzburg</td></tr>
-        <tr><td class="y">2022–2025</td><td><b>Bundeswettbewerb Mathematik</b></td><td class="d">2. Runde: 1. Preis 2023 mit Kolloquium der 3. Runde, 2. Preise 2024 und 2025, 3. Preis 2022</td></tr>
-        <tr><td class="y">2022–2025</td><td><b>IMO-Vorauswahl</b></td><td class="d">Viermal im Kreis der Kandidaten für das deutsche Olympiade-Team</td></tr>
-        <tr><td class="y">2021, 2023</td><td><b>Landessieger</b></td><td class="d">Landeswettbewerb Mathematik Bayern</td></tr>
-        <tr><td class="y">2020–2023</td><td><b>Mathematik-Olympiade Bayern</b></td><td class="d">Landesrunde: 2. Preis 2023, drei 3. Preise; zweimal Auswahlseminar zur Bundesrunde</td></tr>
-        <tr><td class="y">2022–2024</td><td><b>Bundeswettbewerb Informatik</b></td><td class="d">1. Runde: 1. Preis und 3. Preis</td></tr>
-      </tbody>
-    </table>
-    </div>
-  </section>
-
-  <section id="engagement">
-    <h2>Engagement</h2>
-    <div class="cols">
-      <div class="block">
-        <h3>Quod erat demonstrandum e.&nbsp;V.</h3>
-        <p class="meta">Mathematische Talentförderung in Bayern · seit 2021, Kassenwart seit 2025</p>
-        <ul class="dash">
-          <li>Verantwortung für rund 60.000 € Jahresumsatz und etwa 700 Buchungen im Jahr, Sponsorenbetreuung und eine diskrete Härtefallregelung für Teilnehmende</li>
-          <li>Sechs Seminare und Akademien organisiert: Programm, Unterkünfte, Kontakt zu Universitäten</li>
-          <li>Über 25 Stunden eigene Vorträge und Kurse auf 23 Veranstaltungen</li>
-        </ul>
-      </div>
-      <div class="block">
-        <h3>Zeltlager ErlebnisRÄUME</h3>
-        <p class="meta">Kloster Maihingen · Betreuer 2024 und 2025</p>
-        <p>Zwölf Tage in der Ostschweiz mit Jugendlichen: Hochseilelemente wie eine über 20 Meter hohe Himmelsleiter, Nächte unter freiem Himmel, gemeinsame Reflexion. Ich habe unter anderem ein großes Geländespiel entworfen und geleitet.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="projekte">
-    <h2>Projekte und Vorträge</h2>
-    <div class="cols">
-      <div class="block">
-        <h3>Zum Bundeswettbewerb Mathematik 2025</h3>
-        <p class="meta">W-Seminararbeit · Dr. Hans Riegel-Fachpreis 2026</p>
-        <p>Lösungen und Hintergründe zu den vier Aufgaben der zweiten Runde. Ein Beispiel daraus: 2025 = (20 + 25)². Zahlen, die sich so in zwei Hälften zerlegen lassen, nennt die Aufgabe kurios, und es gibt unendlich viele davon.</p>
-        <!-- PDF erst verlinken, wenn die Veröffentlichung der BWM-Aufgabentexte geklärt ist -->
-        <p class="meta">Die Arbeit schicke ich auf Anfrage gern als PDF.</p>
-        <h3 style="margin-top:22px"><a href="https://crates.io/crates/command-rpc">command-rpc</a></h3>
-        <p class="meta">Rust · veröffentlicht auf crates.io</p>
-        <p>Ein Rust-Crate, das Kommandozeilen-Werkzeuge als schlanken Ersatz für RPC-Schnittstellen nutzbar macht: Ein Präprozessor-Makro erzeugt die CLI per AST-Analyse direkt aus dem Code. Eingereicht beim Accelerator-Programm Backdrop Build.</p>
-      </div>
-      <div class="block">
-        <h3>Vorträge und Kurse beim QED</h3>
-        <ul class="clean">
-          <li>Algebraische und analytische Zahlentheorie<br><span class="meta">Kurs auf der Sommerakademie 2024, mit einem Freund</span></li>
-          <li>Dedekindsche Zahlen in Mathematik und Informatik</li>
-          <li>Rust: Ownership und Compiler-Bootstrap</li>
-          <li>Rechnerische Lösungsmethoden für Geometrieaufgaben</li>
-          <li>Preisvortrag „Kuriose Zahlen“, Hans Riegel-Preisverleihung 2026</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section id="interessen">
-    <h2>Was ist eine Primzahl?</h2>
-    <p>Die Antwort hat sich dreimal geändert, und jede neue Antwort hat ein ganzes Gebiet eröffnet. Diese Begriffsgeschichte ist der Grund, warum ich Zahlentheorie studiere.</p>
-    <div class="primes">
-      <div><b>Klassisch</b><p>Eine Zahl mit genau zwei Teilern. So hätte es Euler formuliert.</p></div>
-      <div><b>Dedekind, um 1870</b><p>p teilt ab, also teilt p schon a oder b. Diese Eigenschaft trägt bis zu den Primidealen.</p></div>
-      <div><b>Artin, um 1950</b><p>Eine Stelle eines Zahlkörpers, also eine Bewertung. Damit zählt plötzlich auch eine unendliche Stelle.</p></div>
-    </div>
-    <p style="margin-top:22px">Außerhalb der Mathematik: Schlagzeug seit 2012, zuletzt in Schulorchester und BigBand; Tischtennis und Mountainbike; Bücher über Entscheidungen und Denkfehler, von Dobelli bis Kahneman.</p>
-  </section>
-
-</div>
-
-<section id="kontakt" class="contact">
-  <div class="wrap two">
-    <div>
-      <h2>Kontakt</h2>
-      <p>Für Fragen zu Mathematik, zum QED oder zu gemeinsamen Projekten schreiben Sie mir gern.</p>
-    </div>
-    <dl>
-      <dt>E-Mail</dt><dd><a href="mailto:loos-johannes@gmx.de">loos-johannes@gmx.de</a></dd>
-      <dt>GitHub</dt><dd><a href="https://github.com/la-fourier">github.com/la-fourier</a></dd>
-      <dt>Verein</dt><dd><a href="https://www.qed-verein.de">qed-verein.de</a></dd>
-      <!-- Ergänzen, sobald vorhanden:
-      <dt>Codeberg</dt><dd><a href="https://codeberg.org/NAME">codeberg.org/NAME</a></dd>
-      <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/NAME">linkedin.com/in/NAME</a></dd>
-      <dt>Fediverse</dt><dd><a rel="me" href="https://INSTANZ/@NAME">@NAME@INSTANZ</a></dd>
-      <dt>ORCID</dt><dd><a href="https://orcid.org/0000-...">orcid.org/0000-...</a></dd> -->
-    </dl>
-  </div>
-</section>
+<main>
+  <svg viewBox="-6.5 -6.5 13 13" aria-hidden="true"></svg>
+  <h1>Johannes Loos</h1>
+  <p>Diese Seite wird gerade überarbeitet.<br><span lang="en">This page is being rebuilt.</span></p>
 </main>
-
-<footer>
-  <div class="wrap">
-    <span>© 2026 Johannes Loos · Stand Dezember 2026</span>
-    <span>Gesetzt in Libertinus und Inter · ohne Cookies und Tracker</span>
-  </div>
-</footer>
-
-<script src="site.js"></script>
+<script>
+{
+  const P=n=>{if(n<2)return false;for(let d=2;d*d<=n;d++)if(n%d===0)return false;return true};
+  const g=(a,b)=>{a=Math.abs(a);b=Math.abs(b);if(a&&b)return P(a*a+b*b);const m=a||b;return P(m)&&m%4===3};
+  let h='';
+  for(let a=-6;a<=6;a++)for(let b=-6;b<=6;b++)h+=g(a,b)?`<circle cx="${a}" cy="${-b}" r=".32" fill="var(--blue)"/>`:`<circle cx="${a}" cy="${-b}" r=".09" fill="var(--dot)"/>`;
+  document.querySelector('svg').innerHTML=h;
+}
+</script>
 </body>
 </html>
